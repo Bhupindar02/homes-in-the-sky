@@ -1,16 +1,16 @@
-# VERDANT 20 · Sky residences, Gurugram
+# Powai Heights · Sky Residences, Mumbai
 
 A site for a 20-floor tower of homes. You point at a picture of the tower to choose a floor, see which homes on that floor are available, on hold or sold, open the floor plan, and walk through a home's rooms. The Residences (floors 3 to 18) and the Sky Villas (floors 19 and 20) have full plans; the lobby and club floors are marked "For residents".
 
-Verdant 20 is a demo. The tower, its prices and the contact details are invented.
+Powai Heights is a demo. The tower, its prices and the contact details are invented.
 
 Plain HTML, CSS and JavaScript. No build step and no dependencies.
 
 ## Run it
 ```bash
-python -m http.server 5190
+python -m http.server 5199
 ```
-Then open http://localhost:5190.
+Then open http://localhost:5199.
 
 ## Edit it
 Everything the site says is in `config.js`: the tower's facts, the three groups of floors, the homes on each floor with their sizes and prices, the rooms, and which homes are sold or on hold.

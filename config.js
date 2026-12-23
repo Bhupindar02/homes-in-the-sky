@@ -11,13 +11,13 @@
 // To find a position, open the site with ?place at the end of the address and
 // click on the picture: the numbers appear in the corner.
 window.NIMBUS = {
-  name: "Verdant 20",
-  kind: "Sky residences, Gurugram",
-  email: "homes@verdant20.example",
-  phone: "+91 124 555 0120",
+  name: "Powai Heights",
+  kind: "Sky Residences, Mumbai",
+  email: "homes@powaiheights.example",
+  phone: "+91 22 5550 0120",
 
   title: "Pick your floor.",
-  intro: "Twenty floors at 18 Golf Course Road, Sector 42, four homes to a floor. Point at the tower to choose a floor, then walk through the homes on it.",
+  intro: "Twenty floors at 18 Central Avenue, Powai, Mumbai, four homes to a floor. Point at the tower to choose a floor, then walk through the homes on it.",
   facts: [
     ["Floors", "20"],
     ["Homes", "66"],
@@ -42,11 +42,11 @@ window.NIMBUS = {
       plan: "plan-sky",
       text: "The top two floors hold only two homes. Each has a double-height living room, a private lift lobby and a terrace with a pool, nearly 70 metres above the street.",
       units: [
-        { id: "A", kind: "Sky Villa", beds: 4, size: 410, faces: "East, over the golf course", price: 14.5, rise: 0, dot: { x: 28, y: 42 } },
+        { id: "A", kind: "Sky Villa", beds: 4, size: 410, faces: "East, over Powai Lake", price: 14.5, rise: 0, dot: { x: 28, y: 42 } },
         { id: "B", kind: "Sky Villa", beds: 4, size: 396, faces: "West, over the city", price: 13.9, rise: 0, dot: { x: 55, y: 66 } },
       ],
       rooms: [
-        { id: "living", name: "Living room", text: "Two floors of glass on the corner, a marble stair and a view that runs to the Aravalli hills on a clear day." },
+        { id: "living", name: "Living room", text: "Two floors of glass on the corner, a marble stair and a view that runs to Powai Lake and the hills beyond on a clear day." },
         { id: "terrace", name: "Terrace and pool", text: "A long pool along the edge of the roof, a dining table under the pergola and olive trees in pots." },
       ],
     },
@@ -60,7 +60,7 @@ window.NIMBUS = {
       plan: "plan-typical",
       text: "Every floor has the same four homes around one lift lobby. Two of them have three bedrooms and two have two, and all four have a balcony the full width of the living room.",
       units: [
-        { id: "A", kind: "Corner home", beds: 3, size: 172, faces: "East and south, over the golf course", price: 4.1, rise: 0.05, dot: { x: 26, y: 68 } },
+        { id: "A", kind: "Corner home", beds: 3, size: 172, faces: "East and south, over Powai Lake", price: 4.1, rise: 0.05, dot: { x: 26, y: 68 } },
         { id: "B", kind: "Corner home", beds: 3, size: 164, faces: "West and south, over the city", price: 3.85, rise: 0.05, dot: { x: 74, y: 68 } },
         { id: "C", kind: "Garden-side home", beds: 2, size: 121, faces: "East and north, over the gardens", price: 2.7, rise: 0.03, dot: { x: 22, y: 37 } },
         { id: "D", kind: "City-side home", beds: 2, size: 116, faces: "West and north, over the city", price: 2.55, rise: 0.03, dot: { x: 78, y: 37 } },
